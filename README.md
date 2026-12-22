@@ -39,6 +39,7 @@ I've spent 9+ years in IT. I started in Unix/Linux administration and network en
 | **[serverless-integration-pipeline](https://github.com/kamalakar0415/serverless-integration-pipeline)** | EventBridge-scheduled Lambda that syncs data to a vendor API with webhook alerts on 4xx/5xx errors. Tag-based promotion from dev to int to test to prod with an approval gate, GitHub OIDC (no stored AWS keys) and Terraform for the deploy role. |
 | **[k8s-helm-deploy](https://github.com/kamalakar0415/k8s-helm-deploy)** | Python service on Kubernetes with a production-style Helm chart: probes, zero-downtime rollouts, HPA, PDB and a non-root image. CI installs the chart on a live kind cluster and runs a rolling upgrade on every push. |
 | **[observability-stack](https://github.com/kamalakar0415/observability-stack)** | Prometheus, Alertmanager and Grafana with alert rules, rule unit tests, severity routing to Slack/Teams webhooks and a provisioned dashboard. CI injects failures and checks that the alert reaches the webhook. |
+| **[terraform-aws-platform](https://github.com/kamalakar0415/terraform-aws-platform)** | Terraform modules for a production VPC and EKS cluster (KMS-encrypted secrets, IRSA, flow logs, managed node groups), composed into dev and prod environments with S3 remote state. CI runs fmt, validate, tflint and a Checkov security scan. |
 
 ### Education
 
